@@ -1,0 +1,6 @@
+code,discount_type,amount,description,minimum_spend,usage_limit,individual_use,free_shipping
+WELCOME10,percent,10,"First-order welcome discount",25,500,no,no
+FREESHIP75,fixed_cart,0,"Free shipping on orders over 75",75,1000,no,yes
+BUNDLE15,percent,15,"Bundle promotion for selected product sets",100,250,yes,no
+VIP20,percent,20,"Private demo or VIP client offer",50,100,yes,no
+
